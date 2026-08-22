@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses — Geography by Kanchan Singh</title>
+  <meta name="description" content="Browse all geography course playlists — structured, step-by-step lessons for school, competitive exams, and lifelong learning.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.png" alt="Geography by Kanchan Singh logo" class="brand-logo" id="brandLogo">
+        <span class="brand-text">Geography by Kanchan Singh</span>
+      </a>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="courses.html" class="active">Courses</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <h1>Course Playlists</h1>
+        <p class="page-sub">Structured geography lessons, organised by topic. Each playlist builds from fundamentals to advanced concepts — follow along in order, or jump to what you need.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid grid-3" id="allPlaylists"></div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container">
+        <h2>Don't see a topic you need?</h2>
+        <p>Request a new course or playlist and it may be covered next.</p>
+        <div class="hero-cta">
+          <a href="contact.html" class="btn btn-primary">Request a Topic</a>
+          <a href="https://www.youtube.com/@geographybykanchansingh6247/playlists" target="_blank" rel="noopener" class="btn btn-ghost">View All on YouTube →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="Logo" class="brand-logo small" id="footerLogo">
+        <span>Geography by Kanchan Singh</span>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p class="footer-copy">© <span id="year"></span> Geography by Kanchan Singh. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assets/main.js"></script>
+  <script>
+    // Render all playlists
+    if (typeof PLAYLISTS !== 'undefined') {
+      document.getElementById('allPlaylists').innerHTML = PLAYLISTS.map(renderPlaylistCard).join('');
+    }
+  </script>
+</body>
+</html>
