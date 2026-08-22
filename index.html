@@ -14,7 +14,7 @@
   <header class="site-header">
     <div class="container nav-wrap">
       <a href="index.html" class="brand">
-        <img src="assets/logo.png" alt="Geography by Kanchan Singh logo" class="brand-logo" id="brandLogo">
+        <img src="assets/logo.svg" alt="Geography by Kanchan Singh logo" class="brand-logo" id="brandLogo">
         <span class="brand-text">Geography by Kanchan Singh</span>
       </a>
       <nav class="site-nav">
@@ -30,7 +30,6 @@
   </header>
 
   <main>
-    <!-- Hero -->
     <section class="hero">
       <div class="container">
         <h1>Understand the world,<br>one map at a time.</h1>
@@ -42,7 +41,6 @@
       </div>
     </section>
 
-    <!-- Features -->
     <section class="section">
       <div class="container">
         <h2 class="section-title">Why learners trust these lessons</h2>
@@ -66,7 +64,6 @@
       </div>
     </section>
 
-    <!-- Featured courses preview -->
     <section class="section section-alt">
       <div class="container">
         <h2 class="section-title">Popular playlists</h2>
@@ -75,7 +72,6 @@
       </div>
     </section>
 
-    <!-- CTA -->
     <section class="cta-band">
       <div class="container">
         <h2>Ready to start learning?</h2>
@@ -91,7 +87,7 @@
   <footer class="site-footer">
     <div class="container footer-wrap">
       <div class="footer-brand">
-        <img src="assets/logo.png" alt="Logo" class="brand-logo small" id="footerLogo">
+        <img src="assets/logo.svg" alt="Logo" class="brand-logo small" id="footerLogo">
         <span>Geography by Kanchan Singh</span>
       </div>
       <nav class="footer-nav">
@@ -106,7 +102,6 @@
 
   <script src="assets/main.js"></script>
   <script>
-    // Render featured playlists on home page (subset of full list)
     if (typeof PLAYLISTS !== 'undefined') {
       const featured = PLAYLISTS.slice(0, 3);
       document.getElementById('featuredPlaylists').innerHTML = featured.map(renderPlaylistCard).join('');
