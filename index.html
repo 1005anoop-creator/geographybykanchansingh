@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geography by Kanchan Singh — Learn Geography Visually</title>
+  <meta name="description" content="Geography by Kanchan Singh — clear, visual geography lessons and structured course playlists for students and lifelong learners.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.png" alt="Geography by Kanchan Singh logo" class="brand-logo" id="brandLogo">
+        <span class="brand-text">Geography by Kanchan Singh</span>
+      </a>
+      <nav class="site-nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <h1>Understand the world,<br>one map at a time.</h1>
+        <p class="hero-sub">Clear, visual geography lessons for CBSE board students and competitive exam aspirants. Structured course playlists covering physical geography, Indian geography, mapping, and more — with 50+ videos and growing.</p>
+        <div class="hero-cta">
+          <a href="courses.html" class="btn btn-primary">Explore Courses</a>
+          <a href="https://www.youtube.com/@geographybykanchansingh6247" target="_blank" rel="noopener" class="btn btn-ghost">Visit YouTube Channel →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Why learners trust these lessons</h2>
+        <div class="grid grid-3">
+          <div class="card">
+            <div class="card-icon">🗺️</div>
+            <h3>Map-based explanations</h3>
+            <p>Every concept is grounded in real maps and diagrams, so you can see the geography instead of just reading it.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">📚</div>
+            <h3>Structured playlists</h3>
+            <p>Topics are organised into clear course sequences, letting you build knowledge step by step without getting lost.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🎯</div>
+            <h3>Exam-focused</h3>
+            <p>Coverage aligned with CBSE board syllabi and competitive exams, focusing on what actually shows up in exams.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured courses preview -->
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Popular playlists</h2>
+        <p class="section-sub">A sample of what's on the channel — see all on the <a href="courses.html">Courses page</a>.</p>
+        <div class="grid grid-3" id="featuredPlaylists"></div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-band">
+      <div class="container">
+        <h2>Ready to start learning?</h2>
+        <p>Subscribe on YouTube to never miss a new lesson, or reach out with questions and topic requests.</p>
+        <div class="hero-cta">
+          <a href="https://www.youtube.com/@geographybykanchansingh6247" target="_blank" rel="noopener" class="btn btn-primary">Subscribe on YouTube</a>
+          <a href="contact.html" class="btn btn-ghost">Request a Topic</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="Logo" class="brand-logo small" id="footerLogo">
+        <span>Geography by Kanchan Singh</span>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p class="footer-copy">© <span id="year"></span> Geography by Kanchan Singh. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assets/main.js"></script>
+  <script>
+    // Render featured playlists on home page (subset of full list)
+    if (typeof PLAYLISTS !== 'undefined') {
+      const featured = PLAYLISTS.slice(0, 3);
+      document.getElementById('featuredPlaylists').innerHTML = featured.map(renderPlaylistCard).join('');
+    }
+  </script>
+</body>
+</html>
